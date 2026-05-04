@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>snt_product_plus</name>
+    <displayName><![CDATA[SNT Product Plus]]></displayName>
+    <version><![CDATA[2.0.0]]></version>
+    <description><![CDATA[Module combinant les fonctionnalit&eacute;s de Template de Page Produit et de Barre de D&eacute;filement Produit]]></description>
+    <author><![CDATA[SNT2]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+	<confirmUninstall><![CDATA[Êtes-vous sûr de vouloir désinstaller ?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+	<limited_countries></limited_countries>
+</module>
